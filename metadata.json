@@ -1,0 +1,6 @@
+{
+  "name": "Motabberul Physics Academy",
+  "description": "An interactive physics learning and branding portal by Motabberul Islam Sir, featuring interactive simulations, formula calculators, practice quizzes, and a Bangla AI Physics Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
